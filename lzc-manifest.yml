@@ -15,8 +15,8 @@ application:
       backend: http://gcopy:3375/
 services:
   gcopy:
-    # upstream: llaoj/gcopy:v3.0.1
-    image: registry.lazycat.cloud/czyt/llaoj/gcopy:9ce739562ef5dc08
+    # upstream: llaoj/gcopy:v3.1.0
+    image: registry.lazycat.cloud/czyt/llaoj/gcopy:1bb7df0c5e62f474
     environment:
       - GCOPY_APP_KEY={{ stable_secret "appkey$110" }}
       - GCOPY_LISTEN=:3375
